@@ -68,7 +68,7 @@ ejecutamos el exploit
 configuramos los payload
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/6dbb34bc-a2a5-4171-9099-d40145a86870)
 seleccionamos el cliente que va a ser atacado 
-![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/a90ba13d-a906-4ccb-bf35-079dc6ce3c88)
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/37c038ed-944b-460e-b4b4-4fcc1d40fcf9)
 Ejecutamos el exploit con el comando exploit
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/61591572-0f2d-4b4b-aadb-aa9e73a43261)
 
