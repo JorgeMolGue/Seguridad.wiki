@@ -17,6 +17,15 @@ _**#Vulnerabilidades en ubuntu utilizando kali mediante samba.**_
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/cf2c965d-58d6-4976-9cbd-a4f5a766566a)
 ### Comprobamos la conectividad entre las maquinas 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/25736fc8-149d-4512-81fc-a49aef42b9cb)
+### Con el comando nmap y los siguientes parámetros
+     * -p  --> Escanea todos los puertos desde el 1 hasta el 65535
+     * -sV --> Detecta la versión de los servicios en los puestos q están abiertos
+     * -sC --> Ejecuta un script que detecta las vulnerabilidades de os puertos abiertos 
+     * -oA --> Indicar que nos guarde el análisis en un archivo
+
+
+
+
 
 
 
