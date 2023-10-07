@@ -24,6 +24,12 @@ _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 ### Configuramos el payload con la ip de la maquina que vamos a atacar y con la ip de la maquina que vamos a usar para atacar.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/8c7d620e-1795-4c77-bfb8-3cf99cc7cef6)
 
+### Mediante el comando run se hace al ataque automático y accederíamos al ubuntu que estamos atacando.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/117b69dc-b0ac-4b96-9a70-66c7af3ed590)
+
+### Demostracion de un listado del ubuntu que hemos atacado, desde dentro.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/2b76cca3-afca-43bc-aefd-2c88677d09c8)
+
 
 
 **_# Vulnerabilidades en Windows utilizando Kali_**
