@@ -2,32 +2,32 @@ _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 
 ##Comandos utilizados desde Kali
 
-### Primero miramos que ip tiene nuestra máquina metasploit de Ubuntu
+ Primero miramos que ip tiene nuestra máquina metasploit de Ubuntu
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/59d0e01f-69f8-404c-b223-069485e28fa1)
 
-### Ingresamos desde Kali a una terminal y ejecutamos el comando msfconfig para iniciar el framework de metasploit.
-### Después ingresamos el siguiente comando para conectarnos a la máquina de Ubuntu mediante su ip.
+ Ingresamos desde Kali a una terminal y ejecutamos el comando msfconfig para iniciar el framework de metasploit.
+ Después ingresamos el siguiente comando para conectarnos a la máquina de Ubuntu mediante su ip.
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/92570c5c-94c6-4827-85c7-2df357a89611)
 
 
-### En la siguiente captura explomatos la vulnerabilidades accediendo al ubuntu mediante exploit.
+ En la siguiente captura explomatos la vulnerabilidades accediendo al ubuntu mediante exploit.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/940498a1-4eb6-4d4d-87fe-62b388e37c36)
 `
 ## Otra vulnerabilidad de ubuntu. Vulnerabilidad unrealircd
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/a14863d3-6165-4430-a57b-09f40581e29b)
 
-### Seleccionamos el exploit.
+ Seleccionamos el exploit.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/97c5e310-d3e2-49be-8176-f3869dee9368)
 
-### Configuramos el payload con la ip de la maquina que vamos a atacar y con la ip de la maquina que vamos a usar para atacar.
+ Configuramos el payload con la ip de la maquina que vamos a atacar y con la ip de la maquina que vamos a usar para atacar.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/8c7d620e-1795-4c77-bfb8-3cf99cc7cef6)
 
-### Mediante el comando run se hace al ataque automático y accederíamos al ubuntu que estamos atacando.
+ Mediante el comando run se hace al ataque automático y accederíamos al ubuntu que estamos atacando.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/117b69dc-b0ac-4b96-9a70-66c7af3ed590)
 
-### Demostracion de un listado del ubuntu que hemos atacado, desde dentro.
+ Demostracion de un listado del ubuntu que hemos atacado, desde dentro.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/2b76cca3-afca-43bc-aefd-2c88677d09c8)
 
 
