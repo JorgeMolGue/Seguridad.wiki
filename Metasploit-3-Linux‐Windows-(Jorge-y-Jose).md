@@ -12,6 +12,10 @@ _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/92570c5c-94c6-4827-85c7-2df357a89611)
 
 
+### En la siguiente captura explomatos la vulnerabilidades accediendo al ubuntu mediante exploit.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/940498a1-4eb6-4d4d-87fe-62b388e37c36)
+
+
 **_# Vulnerabilidades en Windows utilizando Kali_**
 ### Primero miramos la dirección ip de nuestro servidor de Windows
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/cf2c965d-58d6-4976-9cbd-a4f5a766566a)
