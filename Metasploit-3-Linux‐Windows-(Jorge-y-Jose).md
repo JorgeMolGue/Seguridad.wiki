@@ -48,6 +48,36 @@ Usamos el comando  sqlmap -u "http://192.168.1.115" --batch --dbs --level 2 --ri
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/fc642fdb-ead9-471e-989e-8527ec76cab8)
 
+## realizar el 1º ataque para explotar las vulnerabilidades
+
+ejecutamos el comando msfconsole entramos a la consola de metasploit 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/b30290e2-34c4-4012-b101-910280436812)
+entremos en el exploit y miramos las opciones
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/d8002f2c-2050-487b-9124-49a8e4e6ab69)
+Seleccionamos el host que se va a producir el ataque 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/559221d3-11d5-4671-8ae6-8a155aafc3a7)
+ejecutamos el exploit con el comando exploit 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/aa2a5248-0138-40dd-bd99-775183a13d81)
+
+
+## Siguiente vulnerabilidad 
+volvemos a acceder a la consola 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/b30290e2-34c4-4012-b101-910280436812)
+ejecutamos el exploit
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/ea534f5d-22fd-465e-b7c5-0bf370bbabbe)
+configuramos los payload
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/6dbb34bc-a2a5-4171-9099-d40145a86870)
+seleccionamos el cliente que va a ser atacado 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/a90ba13d-a906-4ccb-bf35-079dc6ce3c88)
+Ejecutamos el exploit con el comando exploit
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/61591572-0f2d-4b4b-aadb-aa9e73a43261)
+
+
+
+
+
+
+
 
 
 
