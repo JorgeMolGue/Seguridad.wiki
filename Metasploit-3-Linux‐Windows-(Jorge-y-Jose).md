@@ -1,6 +1,6 @@
 _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 
-##Comandos utilizados desde Kali
+#Comandos utilizados desde Kali
 
  Primero miramos que ip tiene nuestra máquina metasploit de Ubuntu
 
