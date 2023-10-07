@@ -18,6 +18,12 @@ _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 ## Otra vulnerabilidad de ubuntu. Vulnerabilidad unrealircd
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/a14863d3-6165-4430-a57b-09f40581e29b)
 
+### Seleccionamos el exploit.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/97c5e310-d3e2-49be-8176-f3869dee9368)
+
+### Configuramos el payload con la ip de la maquina que vamos a atacar y con la ip de la maquina que vamos a usar para atacar.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/8c7d620e-1795-4c77-bfb8-3cf99cc7cef6)
+
 
 
 **_# Vulnerabilidades en Windows utilizando Kali_**
