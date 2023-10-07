@@ -14,6 +14,10 @@ _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 
 ### En la siguiente captura explomatos la vulnerabilidades accediendo al ubuntu mediante exploit.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/940498a1-4eb6-4d4d-87fe-62b388e37c36)
+`
+## Otra vulnerabilidad de ubuntu. Vulnerabilidad unrealircd
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/a14863d3-6165-4430-a57b-09f40581e29b)
+
 
 
 **_# Vulnerabilidades en Windows utilizando Kali_**
