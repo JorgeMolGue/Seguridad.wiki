@@ -1,13 +1,13 @@
-_**#Vulnerabilidades en ubuntu utilizando kali mediante samba.**_
+_**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
 
-##Comandos utilizados desde kali
+##Comandos utilizados desde Kali
 
-### Primero miramos que ip tiene nuestra máquina metasploit de ubuntu
+### Primero miramos que ip tiene nuestra máquina metasploit de Ubuntu
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/59d0e01f-69f8-404c-b223-069485e28fa1)
 
-### Ingresamos desde kali a una terminal y ejecutamos el comando msfconfig para iniciar el framework de metasploit.
-### Deespues ingresamos el siguiente comando para conectarnos a la máquina de ubuntu mediante su ip.
+### Ingresamos desde Kali a una terminal y ejecutamos el comando msfconfig para iniciar el framework de metasploit.
+### Después ingresamos el siguiente comando para conectarnos a la máquina de Ubuntu mediante su ip.
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/92570c5c-94c6-4827-85c7-2df357a89611)
 
@@ -18,6 +18,7 @@ _**#Vulnerabilidades en ubuntu utilizando kali mediante samba.**_
 ### Comprobamos la conectividad entre las maquinas 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/25736fc8-149d-4512-81fc-a49aef42b9cb)
 ### Con el comando nmap y los siguientes parámetros
+   nmap -p -sV -Sc -oA ruta del archivo dirección ip sistema que queremos analizar
      * -p  --> Escanea todos los puertos desde el 1 hasta el 65535
      * -sV --> Detecta la versión de los servicios en los puestos q están abiertos
      * -sC --> Ejecuta un script que detecta las vulnerabilidades de os puertos abiertos 
