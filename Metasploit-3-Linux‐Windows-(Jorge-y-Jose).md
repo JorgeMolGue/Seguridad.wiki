@@ -44,9 +44,10 @@ _**#Vulnerabilidades en Ubuntu utilizando Kali mediante samba.**_
      * -sC --> Ejecuta un script que detecta las vulnerabilidades de os puertos abiertos 
      * -oA --> Indicar que nos guarde el análisis en un archivo
 
+Usamos el comando  sqlmap -u "http://192.168.1.115" --batch --dbs --level 2 --risk bbdwin (archivo donde se guardan los análisis ) 
 
 
-
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/fc642fdb-ead9-471e-989e-8527ec76cab8)
 
 
 
