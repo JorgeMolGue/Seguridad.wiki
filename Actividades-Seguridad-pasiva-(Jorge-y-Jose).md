@@ -6,7 +6,7 @@ los siguientes elementos: descripción, http de descarga y http de
 tutorial/manual de uso, http de ejemplo de aplicación/uso, otros
 aspectos.
 
-## Analiza y describe los sistemas biométricos que actualmente se
+## Actividad 2 Analiza y describe los sistemas biométricos que actualmente se
 están utilizando, así como los estudios de implantación de
 nuevas tecnologías respecto a este campo.
 
