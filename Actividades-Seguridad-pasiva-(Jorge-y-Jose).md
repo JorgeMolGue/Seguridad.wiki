@@ -175,4 +175,17 @@ Lo que quieres que haga el pc cuando acabe la clonación lo podemos elegir.
 
 y ya se completaría la instalación sola.
 
+## Actividad 20
+
+Realiza la instalación de un Ubuntu con RAID X
+
+
+## Actividad 22
+
+Instalación y puesta en marcha de un sistema de
+almacenamiento compartido SAN. Utilizar Openfiler.
+
+instalamos openfiler (yo lo hago con virtualbox), no enseño toda la instalacion ya que es una instalacion normal, con la diferencia que nos dice, poner el adaptador de red en dhcp para que obtenga una ip por dhcp
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/b1942280-7ff6-40e8-a2ec-94db6a655be5)
 
