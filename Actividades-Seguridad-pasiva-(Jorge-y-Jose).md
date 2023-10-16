@@ -78,5 +78,6 @@ como el script mostrado, realizamos 3 scripts.
 
 le damos permisos de ejecución con chmod.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/6d1ee3a3-6513-42cf-a8d9-300fcbf5f281)
+
 Esto ejecutará los scripts de copia de seguridad a las 2:00 AM, 4:00 AM y 6:00 AM respectivamente, todos los días.
 
