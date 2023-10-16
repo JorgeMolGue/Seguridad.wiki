@@ -108,5 +108,11 @@ para que se ejecute todos los dias a las 2 AM
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/a24149bc-002b-46b8-9f9c-f1de20b35f09)
 
 
+## Actividad 14
+
+Explica y ejercita las opciones más importantes de la herramienta
+de clonación Clonezilla. Considera que la clonación se realiza en el mismo
+equipo. Realiza la restauración con el fin de comprobar el proceso realizado.
+
 
 
