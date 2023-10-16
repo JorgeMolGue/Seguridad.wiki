@@ -12,4 +12,6 @@ aspectos.
 están utilizando, así como los estudios de implantación de
 nuevas tecnologías respecto a este campo.
 
+Reconocimiento facial: Es conveniente y no requiere contacto físico, lo que puede ser importante en situaciones donde la higiene es crítica
+
 
