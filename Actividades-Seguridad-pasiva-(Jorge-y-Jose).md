@@ -8,7 +8,8 @@ aspectos.
 ### Dump
 
 
-## Actividad 2 Analiza y describe los sistemas biométricos que actualmente se
+## Actividad 2 
+Analiza y describe los sistemas biométricos que actualmente se
 están utilizando, así como los estudios de implantación de
 nuevas tecnologías respecto a este campo.
 
@@ -23,7 +24,7 @@ nuevas tecnologías respecto a este campo.
 **Geometría de la mano:** La geometría de la mano es única para cada individuo y puede ser utilizada para sistemas de control de acceso y autenticación.
 
 
-Estudios del campo Biométrico:
+_**Estudios del campo Biométrico:**_
 
 -Evaluación de precisión y confiabilidad.
 
@@ -38,3 +39,8 @@ Integración en sistemas existentes.
 -Costos y beneficios.
 
 -Factores culturales y éticos.
+
+## Actividad 6
+Configura y automatiza la copia de seguridad en un entorno linux de una
+estructura de directorios. Utiliza para ello el comando tar y el servicio crond –
+consideramos que la copia se realiza en el mismo equipo.
