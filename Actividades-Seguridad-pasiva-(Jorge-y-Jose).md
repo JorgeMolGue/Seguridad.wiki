@@ -12,11 +12,11 @@ aspectos.
 están utilizando, así como los estudios de implantación de
 nuevas tecnologías respecto a este campo.
 
-Reconocimiento facial: Es conveniente y no requiere contacto físico, lo que puede ser importante en situaciones donde la higiene es crítica.
-Escaneo de huellas dactilares: Las huellas dactilares son únicas y relativamente estables en el tiempo, lo que hace que este sistema sea muy confiable.
-Escaneo de iris: Los patrones de iris son altamente únicos y estables. Este sistema es muy preciso y no requiere contacto físico.
-Escaneo de voz: La voz es única para cada individuo y puede ser una forma conveniente de autenticación, especialmente en aplicaciones de voz asistente y sistemas de reconocimiento de voz.
-Geometría de la mano: La geometría de la mano es única para cada individuo y puede ser utilizada para sistemas de control de acceso y autenticación.
+**Reconocimiento facial:** Es conveniente y no requiere contacto físico, lo que puede ser importante en situaciones donde la higiene es crítica.
+**Escaneo de huellas dactilares:** Las huellas dactilares son únicas y relativamente estables en el tiempo, lo que hace que este sistema sea muy confiable.
+**Escaneo de iris:** Los patrones de iris son altamente únicos y estables. Este sistema es muy preciso y no requiere contacto físico.
+**Escaneo de voz:** La voz es única para cada individuo y puede ser una forma conveniente de autenticación, especialmente en aplicaciones de voz asistente y sistemas de reconocimiento de voz.
+**Geometría de la mano:** La geometría de la mano es única para cada individuo y puede ser utilizada para sistemas de control de acceso y autenticación.
 
 
 Estudios del campo Biométrico:
