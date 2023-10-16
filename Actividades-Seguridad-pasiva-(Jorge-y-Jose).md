@@ -5,7 +5,7 @@ resulten de la búsqueda de información, en el que se describan
 los siguientes elementos: descripción, http de descarga y http de
 tutorial/manual de uso, http de ejemplo de aplicación/uso, otros
 aspectos.
-
+### Dump
 
 
 ## Actividad 2 Analiza y describe los sistemas biométricos que actualmente se
