@@ -26,9 +26,15 @@ nuevas tecnologías respecto a este campo.
 Estudios del campo Biométrico:
 
 -Evaluación de precisión y confiabilidad.
+
 -Experiencia del usuario y aceptación.
+
 -Seguridad y vulnerabilidades.
+
 -Privacidad y protección de datos.
+
 Integración en sistemas existentes.
+
 -Costos y beneficios.
+
 -Factores culturales y éticos.
