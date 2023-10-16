@@ -79,5 +79,32 @@ como el script mostrado, realizamos 3 scripts.
 le damos permisos de ejecución con chmod.
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/6d1ee3a3-6513-42cf-a8d9-300fcbf5f281)
 
+
 Esto ejecutará los scripts de copia de seguridad a las 2:00 AM, 4:00 AM y 6:00 AM respectivamente, todos los días.
+
+## Actividad 12
+
+Configura y automatiza la copia de seguridad en un entorno
+linux de una estructura de directorios. Utiliza para ello el comando
+duplicity y el servicio crond – consideramos que la copia se realiza
+en el mismo equipo-.
+
+Instalamos duplicity si no lo tenemos instaaldo.
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/6d7b54d7-7d10-4b78-926a-d342d90d371c)
+
+Creanmmos script de copia de seguridad
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/1ab38109-f11f-4d00-a9fe-93ffe94e1413)
+
+le damos permiso de ejecución.
+
+entramos a crontab -e y añadimos la linea 
+
+0 2 * * * /ruta/del/script/backup_script.sh
+
+para que se ejecute todos los dias a las 2 AM
+
+
+
 
