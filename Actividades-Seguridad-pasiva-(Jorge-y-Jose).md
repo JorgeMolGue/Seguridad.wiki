@@ -70,3 +70,13 @@ Configura y automatiza la copia de seguridad en un entorno linux de una
 estructura de directorios. Utiliza para ello el comando dd y el servicio crond –
 consideramos que la copia se realiza en el mismo equipo-. Considerar distintos
 programas de copia, cada uno de ellos con sus correspondientes momentos.
+
+Creamos 3 scripts para generar los diferentes scripts en momentos diferentes.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/88d38852-9f10-4484-8505-0e39d7ac95c0)
+
+como el script mostrado, realizamos 3 scripts.
+
+le damos permisos de ejecución con chmod.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/6d1ee3a3-6513-42cf-a8d9-300fcbf5f281)
+Esto ejecutará los scripts de copia de seguridad a las 2:00 AM, 4:00 AM y 6:00 AM respectivamente, todos los días.
+
