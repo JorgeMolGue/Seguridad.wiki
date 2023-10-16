@@ -63,3 +63,10 @@ Guarda y cierra el crontab.
 Ahora, tu sistema Linux realizará una copia de seguridad todos los días a las 2:00 AM utilizando el script que creaste con el comando tar.
 
 Las rutas usadas son de pruebas (hay que colocar las rutas donde queramos guardar el script.
+
+## Actividad 10
+
+Configura y automatiza la copia de seguridad en un entorno linux de una
+estructura de directorios. Utiliza para ello el comando dd y el servicio crond –
+consideramos que la copia se realiza en el mismo equipo-. Considerar distintos
+programas de copia, cada uno de ellos con sus correspondientes momentos.
