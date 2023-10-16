@@ -44,3 +44,22 @@ Integración en sistemas existentes.
 Configura y automatiza la copia de seguridad en un entorno linux de una
 estructura de directorios. Utiliza para ello el comando tar y el servicio crond –
 consideramos que la copia se realiza en el mismo equipo.
+
+Crea el script de copia de seguridad.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/161c1ba2-5fe9-474d-ad59-76f49014c31b)
+
+le damos permisos de ejecución 
+chmod +x backup_script.sh
+
+entramos con crontab -e para editar el archivo que ejecutara el script.
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/9c31ff28-7d48-4b95-8ba1-87c4d4cb26b8)
+
+Descomentamos la linea.
+
+En este ejemplo, 0 2 * * * significa "a las 2:00 AM todos los días".
+
+Guarda y cierra el crontab.
+
+Ahora, tu sistema Linux realizará una copia de seguridad todos los días a las 2:00 AM utilizando el script que creaste con el comando tar.
+
+Las rutas usadas son de pruebas (hay que colocar las rutas donde queramos guardar el script.
