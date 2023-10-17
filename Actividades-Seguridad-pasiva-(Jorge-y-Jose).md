@@ -58,6 +58,19 @@ Integración en sistemas existentes.
 
 -Factores culturales y éticos.
 
+## Actividad 3
+Analiza el asistente/herramienta de copias de seguridad con el programador de tareas, restauración de las copias de seguridad, puntos de
+restauración, disco de reparación y reinicio del sistema en reparación/restauración en un entorno Windows 10 o 2019  windows 2019  server. Realiza el ejemplo pertinente que muestre la utilización de herramienta.
+
+Tenemos que ir a configuración > Actualización y seguridad >copia de seguridad , agregamos una unidad donde se va a realizar la copia 
+para restaurar estos archivos vamos a la sección de actualizar y seguridad y recuperación.
+Crear un punto de restauración, seleccionamos la unida de disco y le damos a configurar y aceptamos para restaurar desde este punto vamos a la opcion restaura sistema y seguimos las instrucciones 
+
+## Actividad 5 
+Analiza, configura y prueba la herramienta de copia de seguridad Backup4all.
+
+
+
 ## Actividad 6
 Configura y automatiza la copia de seguridad en un entorno linux de una
 estructura de directorios. Utiliza para ello el comando tar y el servicio crond –
