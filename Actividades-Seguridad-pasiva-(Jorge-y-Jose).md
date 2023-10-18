@@ -116,8 +116,20 @@ Configura y automatiza la copia de seguridad en un entorno linux de una estructu
 linux/windows (host remote).
 
 ## actividad 9
-Analizar, implementa, configura en un entorno linux la herramienta rsync
-Es una herramienta para copiar datos entre directorios tanto local como remotamente
+Analizar, implementa, configura en un entorno linux la herramienta rsync.
+
+Es una herramienta para copiar datos entre directorios tanto local como remotamente 
+Para comenzar crearemos 2 directorios con unos archivos dentro 
+y sincronizamos esos 2 directorios
+
+![fusion](https://github.com/JorgeMolGue/Seguridad/assets/146191304/0c3f4fc7-903a-4022-a404-26bd668efcfd)
+
+También podemos hacer conexiones remotas entre 2 máquinas  
+
+con el comando rsync -a -avzh /ruta/ host2:ruta/
+también se pueden hacer copias remotas por ssh
+rsync -avzhe ssh admin@10.0.0.100:/backups/file001.log /var/log/.
+
 
 
 ## Actividad 10
