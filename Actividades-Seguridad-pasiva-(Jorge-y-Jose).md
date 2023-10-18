@@ -115,6 +115,10 @@ Las rutas usadas son de pruebas (hay que colocar las rutas donde queramos guarda
 Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios, considerando que la copia se realiza en otro equipo
 linux/windows (host remote).
 
+## actividad 9
+Analizar, implementa, configura en un entorno linux la herramienta rsync
+Es una herramienta para copiar datos entre directorios tanto local como remotamente
+
 
 ## Actividad 10
 
