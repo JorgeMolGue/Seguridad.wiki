@@ -69,7 +69,24 @@ Crear un punto de restauración, seleccionamos la unida de disco y le damos a co
 ## Actividad 5 
 Analiza, configura y prueba la herramienta de copia de seguridad Backup4all.
 
+Primero tenemos que descargar el programa desde la pagina web oficial de descarga
+https://www.backup4all.com/download.html
+Una vez la tengamos instalado ejecutamos la aplicación y nos da a elegir al medio que queremos hacer la copia de seguridad
+* local
+* network
+* online
 
+![opciones_copia](https://github.com/JorgeMolGue/Seguridad/assets/146191304/db89930e-cf09-4b59-bd30-4acee51bf08a)
+en mi caso voy a realizar una copia de seguridad local.
+cuando seleccionamos la opción de copia de seguridad nos pide que especifiquemos el rango de la copia de seguridad si queremos que sea total, parcial, incremental,también podemos securizar la carpeta de la copia de seguridad ,mediante una contraseña 
+ 
+![opcional](https://github.com/JorgeMolGue/Seguridad/assets/146191304/2640607f-37b2-434d-aff0-ce2c26d05ef2)
+
+En la siguiente pestaña le podemos programar la frecuencia con la que queremos realizar la copia de seguridad podemos configurar varias copias de seguridad con diferentes momentos temporales por ejemplo una incremental cada dia una parcial cada semana y una total cada trimestre
+
+![periodicidad de copias de seguridad](https://github.com/JorgeMolGue/Seguridad/assets/146191304/32d537d8-118d-472b-97db-59513d486163)
+Una vez configurada la copia de seguridad podemos guardar la configuración y ejecutarla cuando la necesitemos o ejecutarla 
+![comienzo copia](https://github.com/JorgeMolGue/Seguridad/assets/146191304/eb4e92f8-d971-4a06-a7af-753201d10113)
 
 ## Actividad 6
 Configura y automatiza la copia de seguridad en un entorno linux de una
@@ -94,6 +111,10 @@ Guarda y cierra el crontab.
 Ahora, tu sistema Linux realizará una copia de seguridad todos los días a las 2:00 AM utilizando el script que creaste con el comando tar.
 
 Las rutas usadas son de pruebas (hay que colocar las rutas donde queramos guardar el script.
+## Actividad 7
+Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios, considerando que la copia se realiza en otro equipo
+linux/windows (host remote).
+
 
 ## Actividad 10
 
