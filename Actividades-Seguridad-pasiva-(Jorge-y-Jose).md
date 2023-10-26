@@ -229,6 +229,39 @@ y ya se completaría la instalación sola.
 
 Realiza la instalación de un Ubuntu con RAID X
 
+cree 3 particiones una para el sistema y 2 mas los cuales van a hacer el raid 1
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/c3ceea88-5805-4879-97fa-d8e59e722343)
+
+seleccionamos el disco donde vamos a instalar ubuntu y le ponemos le punto de montaje /boot
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/23be8660-7cd8-443c-bff2-16bf95dd526a)
+
+Entramos en create raid por software
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/67f4a67c-8f96-44ea-97f7-7db5f2a7243e)
+
+Seleccionamos los dos discos con los que vamos a hacer raid y el tipo de raid, en este caso raid 1
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/d3d854be-851d-4aa9-a4db-c58c735a284f)
+
+Creamos una partición para la memoria swap del raid
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/23233954-7f9f-4eab-92de-63f6905f7cc6)
+
+ahora creamos la raiz en la particion del raid
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/10fbf425-6f4a-4973-9cb5-151201e00b4b)
+
+y en el espacio restante de la partición del raid creamos un espacio para nuestros datos
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/933f6016-7ab8-496e-b0b8-a13f2533ecf6)
+
+Así quedarian las particiones
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/1095deef-e297-4d9c-a427-cf7f85bac946)
+
+
 
 ## Actividad 22
 
