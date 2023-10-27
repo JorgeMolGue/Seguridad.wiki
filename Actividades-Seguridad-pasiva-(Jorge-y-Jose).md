@@ -272,3 +272,15 @@ instalamos openfiler (yo lo hago con virtualbox), no enseño toda la instalacion
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/b1942280-7ff6-40e8-a2ec-94db6a655be5)
 
+Tras la instalación nos da una dirección IP para accedes a la configuracion desde un navegador web.
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/fa020a93-e45b-4eef-bae8-abaa1076b989)
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/6c2fdb1c-ed85-48e2-882f-296e22d2103c)
+
+Creamos una partición raid
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/9f961144-b4bf-439b-8265-b3fbda1655d5)
+
+
+
