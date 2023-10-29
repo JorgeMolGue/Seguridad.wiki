@@ -174,6 +174,27 @@ entramos a crontab -e y añadimos la linea
 para que se ejecute todos los dias a las 2 AM
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/a24149bc-002b-46b8-9f9c-f1de20b35f09)
+##actividad 13 
+Cron es el programa que permite a usuarios de Linux poder automatizar los comandos o scripts
+Es usado para acciones de administración que se realizan periódicamente 
+Para empezar a usar cron tenemos que despertar al demonio 
+En nuestro caso /etc/init.d/crond start y comprobar el estado  /etc/init.d/crond start
+ 
+![status](https://github.com/JorgeMolGue/Seguridad/assets/146191304/4b9600bf-dfd9-42db-b2c6-2a297659738b)
+
+
+Una vez tenemos el demonio iniciado tenemos que tener claro que el directorio /etc tiene creados unos directorios que indica el tiempo en el que se repite el script
+ 
+![etc](https://github.com/JorgeMolGue/Seguridad/assets/146191304/553246c6-7532-4bae-a76a-c8b99a4a732a)
+
+El modelo de script que tiene por defecto cron sería el siguiente 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/505fa35c-b1d5-4818-a2c6-b2857e7a54f2)
+
+ 
+Como podemos apreciar acabamos de crear un script que necesitamos darle permisos para que los usuarios puedan ejecutarlos 
+Comod permisos respaldo.sh
+y añadirlo en alguno de los directorios dependiendo del nivel de periodicidad que el usuario necesite
+
 
 
 ## Actividad 14
