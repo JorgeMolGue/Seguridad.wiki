@@ -174,7 +174,7 @@ entramos a crontab -e y añadimos la linea
 para que se ejecute todos los dias a las 2 AM
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/a24149bc-002b-46b8-9f9c-f1de20b35f09)
-##actividad 13 
+## actividad 13 
 Cron es el programa que permite a usuarios de Linux poder automatizar los comandos o scripts
 Es usado para acciones de administración que se realizan periódicamente 
 Para empezar a usar cron tenemos que despertar al demonio 
