@@ -139,16 +139,20 @@ estructura de directorios. Utiliza para ello el comando dd y el servicio crond �
 consideramos que la copia se realiza en el mismo equipo-. Considerar distintos
 programas de copia, cada uno de ellos con sus correspondientes momentos.
 
-Creamos 3 scripts para generar los diferentes scripts en momentos diferentes.
-![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/88d38852-9f10-4484-8505-0e39d7ac95c0)
+Sobre discos duros
+Con esto clonaríamos el disco sda en sdb. (discos SATA):
+sudo dd if=/dev/sda |pv| sudo of=/dev/sdb bs=1M
 
-como el script mostrado, realizamos 3 scripts.
+Con la opción bs=1M , se consigue que tanto la lectura como la escritura se haga en bloques de 1 megabyte
 
-le damos permisos de ejecución con chmod.
-![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/6d1ee3a3-6513-42cf-a8d9-300fcbf5f281)
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/943bed55-6ba2-4b0b-9527-ab95549c91aa)
+
+con el siguiente comando podemos copiar una imágen iso 
+sudo dd if=ruta_de_la_imagen.iso of=/dev/sdX bs=4M status=progress
 
 
-Esto ejecutará los scripts de copia de seguridad a las 2:00 AM, 4:00 AM y 6:00 AM respectivamente, todos los días.
+
+
 
 ## Actividad 12
 
