@@ -77,6 +77,7 @@ Una vez la tengamos instalado ejecutamos la aplicación y nos da a elegir al med
 * online
 
 ![opciones_copia](https://github.com/JorgeMolGue/Seguridad/assets/146191304/db89930e-cf09-4b59-bd30-4acee51bf08a)
+
 en mi caso voy a realizar una copia de seguridad local.
 cuando seleccionamos la opción de copia de seguridad nos pide que especifiquemos el rango de la copia de seguridad si queremos que sea total, parcial, incremental,también podemos securizar la carpeta de la copia de seguridad ,mediante una contraseña 
  
@@ -86,6 +87,7 @@ En la siguiente pestaña le podemos programar la frecuencia con la que queremos 
 
 ![periodicidad de copias de seguridad](https://github.com/JorgeMolGue/Seguridad/assets/146191304/32d537d8-118d-472b-97db-59513d486163)
 Una vez configurada la copia de seguridad podemos guardar la configuración y ejecutarla cuando la necesitemos o ejecutarla 
+
 ![comienzo copia](https://github.com/JorgeMolGue/Seguridad/assets/146191304/eb4e92f8-d971-4a06-a7af-753201d10113)
 
 ## Actividad 6
@@ -94,7 +96,9 @@ estructura de directorios. Utiliza para ello el comando tar y el servicio crond 
 consideramos que la copia se realiza en el mismo equipo.
 
 Crea el script de copia de seguridad.
+
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/161c1ba2-5fe9-474d-ad59-76f49014c31b)
+
 
 le damos permisos de ejecución 
 chmod +x backup_script.sh
