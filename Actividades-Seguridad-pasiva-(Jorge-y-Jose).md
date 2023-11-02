@@ -148,6 +148,7 @@ Con la opción bs=1M , se consigue que tanto la lectura como la escritura se hag
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/943bed55-6ba2-4b0b-9527-ab95549c91aa)
 
 con el siguiente comando podemos copiar una imágen iso 
+
 sudo dd if=ruta_de_la_imagen.iso of=/dev/sdX bs=4M status=progress
 
 
