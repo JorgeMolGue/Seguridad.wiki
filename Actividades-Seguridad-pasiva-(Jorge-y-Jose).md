@@ -86,6 +86,7 @@ cuando seleccionamos la opción de copia de seguridad nos pide que especifiquemo
 En la siguiente pestaña le podemos programar la frecuencia con la que queremos realizar la copia de seguridad podemos configurar varias copias de seguridad con diferentes momentos temporales por ejemplo una incremental cada dia una parcial cada semana y una total cada trimestre
 
 ![periodicidad de copias de seguridad](https://github.com/JorgeMolGue/Seguridad/assets/146191304/32d537d8-118d-472b-97db-59513d486163)
+
 Una vez configurada la copia de seguridad podemos guardar la configuración y ejecutarla cuando la necesitemos o ejecutarla 
 
 ![comienzo copia](https://github.com/JorgeMolGue/Seguridad/assets/146191304/eb4e92f8-d971-4a06-a7af-753201d10113)
