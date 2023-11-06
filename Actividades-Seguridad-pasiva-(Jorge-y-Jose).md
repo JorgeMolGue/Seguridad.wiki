@@ -291,6 +291,27 @@ y en el espacio restante de la partición del raid creamos un espacio para nuest
 Así quedarian las particiones
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/1095deef-e297-4d9c-a427-cf7f85bac946)
+## Actividad 21
+Instalamos openfiler desde la web oficial e insertamos la ISO q no hemos descargado en un virtualizador 
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/3ed5d6d4-4a8c-4287-bba4-0423a6b8f165)
+
+Para poder acceder al sistema vía web tenemos que reducir la versión mínima del tls
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/f1a6ec10-1263-463c-acdb-7038f5dd12d0)
+
+
+Una vez tenemos configurado openfiler tenemos que añadir otro disco al sistema para poder crear un volumen 
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/c463efbc-08d0-4e34-a0a3-1f1d067f90d9)
+
+Una vez tenemos el disco nos dirigimos al apartado volúmenes y creamos un nuevo volumen 
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/d21131bc-7074-4c7b-bf19-1e0ca0283c74)
+
+Después de crear el volumen tenemos que acceder al apartado de servicios y activar el ftp server 
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146191304/28d2d786-abbf-48ca-8527-a9e389586d0f)
 
 
 
