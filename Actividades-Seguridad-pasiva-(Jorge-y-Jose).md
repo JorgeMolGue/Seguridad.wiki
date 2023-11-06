@@ -337,5 +337,19 @@ Creamos una partición raid
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/9f961144-b4bf-439b-8265-b3fbda1655d5)
 
+añadimos a un grupo la particion creada 
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/ba2633cc-52a5-4b32-9c1b-4e8f6e18533a)
+
+Levantamos los servicios necesarios
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/36be89f9-0ba4-4d16-a4ef-d3799627516c)
+
+
+configuramos iscsi targets
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/e6190744-9a48-4f74-b6f6-4c18db1e4143)
+
+
 
 
