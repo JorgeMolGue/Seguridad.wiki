@@ -350,6 +350,14 @@ configuramos iscsi targets
 
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/e6190744-9a48-4f74-b6f6-4c18db1e4143)
 
+San montado en windows
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/4924043b-ba45-442a-9edd-f901d4dd2c4b)
+
+san n montado en ubuntu
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/02bd0e93-608e-434e-a605-09c071def89f)
+
 
 
 
