@@ -356,6 +356,11 @@ San montado en windows
 
 san n montado en ubuntu
 
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/bba71135-3a08-4f05-915e-dca3c7fc5962)
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/5864b5ac-fb0b-4e8d-b9bc-98574bfdcdc5)
+
+
 ![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/02bd0e93-608e-434e-a605-09c071def89f)
 
 
