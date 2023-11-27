@@ -67,6 +67,31 @@ ocredit=-1: Requiere al menos un carácter especial.
 Reinicia el servicio de autenticación
 sudo systemctl restart systemd-logind
 
+Actividad 4- Ataques contra contraseñas
+en Sistemas Windows
+
+ Caso 1.- Utilizar alguna de las herramientas indicadas en el
+tema para obtener las claves del fichero SAM de los usuarios de
+un S.O. Windows.
+
+Actividad 5.- Ataques contra
+contraseñas en Sistemas Linux
+
+1º Instalación de John the Ripper:
+sudo apt-get install john
+
+2º Ejecución de John the Ripper:
+john archivo-de-contraseñas
+
+3º Revisión de Resultados:
+Puedes revisar el archivo john.pot para ver las contraseñas descifradas.
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/56cf09d5-ca2b-46f4-927f-a843d7da8a2b)
+
+![image](https://github.com/JorgeMolGue/Seguridad/assets/146189148/36dc7dda-dd29-4b2e-ba40-6200932f7839)
+
+
+
 Actividad 6
 Realiza un listado de este tipo de herramientas y analiza
 la instalación y configuración de 2
