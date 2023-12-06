@@ -140,3 +140,31 @@ Linux:
 -Dafturn Ofris de Deffa.
 -FSProtect de V13.
 -Lethe de Lihuen.
+
+
+Actividad 7: GRUB.
+
+a) Protege con contraseña el GRUB, para que no se pueda ejecutar secuencia de comandos, como root, en el arranque.
+
+Editar el archivo de configuración de GRUB:
+-/etc/default/grub en sistemas basados en Debian o en /etc/grub.conf o /boot/grub/grub.conf en sistemas basados en Red Hat.
+
+Configurar la contraseña:
+GRUB_HIDDEN_TIMEOUT=0 para evitar que se muestre el menú de GRUB.
+GRUB_TIMEOUT_STYLE=hidden para ocultar el tiempo de espera. 
+Luego, agrega la línea GRUB_PASSWORD=nombre_del_archivo para especificar el archivo que contendrá la contraseña.
+
+GRUB_HIDDEN_TIMEOUT=0
+GRUB_TIMEOUT_STYLE=hidden
+GRUB_PASSWORD=/ruta/al/archivo-de-contraseña
+
+Generar el archivo de contraseña:
+grub-mkpasswd-pbkdf2
+
+Se almacenará en el archivo especificado en GRUB_PASSWORD. Esto generará un hash de contraseña que deberás copiar y pegar en el archivo.
+
+Actualizar la configuración de GRUB:
+sudo update-grub
+
+Reiniciar el sistema:
+sudo reboot
